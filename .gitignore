@@ -1,0 +1,6 @@
+out/
+.repo/
+*.zip
+*.img
+*~
+.DS_Store

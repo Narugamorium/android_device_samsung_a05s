@@ -1,0 +1,16 @@
+# /etc/recovery.fstab
+# Устройства: Samsung Galaxy A05s (a05s)
+# A/B устройство с динамическими разделами
+
+/system          ext4    /dev/block/mapper/system                 flags=slotselect
+/vendor          ext4    /dev/block/mapper/vendor                 flags=slotselect
+/product         ext4    /dev/block/mapper/product                flags=slotselect
+/system_ext      ext4    /dev/block/mapper/system_ext             flags=slotselect
+/odm             ext4    /dev/block/mapper/odm                    flags=slotselect
+
+/data            f2fs    /dev/block/bootdevice/by-name/userdata   flags=encryptable=/dev/block/bootdevice/by-name/metadata
+/cache           ext4    /dev/block/bootdevice/by-name/cache
+/mnt/scratch     emmc    /dev/block/bootdevice/by-name/scratch
+
+# Метки для динамических разделов
+/super           emmc    /dev/block/bootdevice/by-name/super
